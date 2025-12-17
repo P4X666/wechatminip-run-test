@@ -1,0 +1,24 @@
+{
+  "name": "wechatminip-run-test",
+  "version": "1.0.0",
+  "description": "",
+  "author": "pengshixing",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@types/jest": "^30.0.0",
+    "dayjs": "^1.11.19",
+    "eslint": "^8.57.1",
+    "jest": "^30.2.0",
+    "miniprogram-automator": "^0.12.1",
+    "miniprogram-ci": "^2.1.26"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-jest": "^30.2.0"
+  }
+}
